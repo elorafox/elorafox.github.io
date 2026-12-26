@@ -1,11 +1,11 @@
 {
   "app.elorafox.browser": {
-    "version": "162.0.2.1",
-    "release-notes": "https://github.com/elorafox/elorafox/releases/tag/v162.0.2.1",
+    "version": "162.0.2.2",
+    "release-notes": "https://github.com/elorafox/elorafox/releases/tag/v162.0.2.2",
     "arm64-v8a": {
-      "version-code": 2016204210,
-      "sha512sum": "9e2837253907412adcda4b8ff16423909a8d6db8443411210a08c9b2a381a2f56c35df93d496cd2c3c8c9222cd823c2d7110f0c7f9b3ed19318ec44d582fc971",
-      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.1/EloraFox-162.0.2.1.apk"
+      "version-code": 2016204354,
+      "sha512sum": "2e367515a3d5ec7e4597be6744506745d71ccfb377e92a1226b8348015c9055b2467ef69565ff3c8f912d7dce758783a7a1cb4f1f551d06cde6fbf38feced020",
+      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.2/EloraFox-162.0.2.2.apk"
     }
   }
 }
