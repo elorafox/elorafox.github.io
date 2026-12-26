@@ -1,0 +1,11 @@
+{
+  "app.elorafox.browser": {
+    "version": "162.0.2.1",
+    "release-notes": "https://github.com/elorafox/elorafox/releases/tag/v162.0.2.1",
+    "arm64-v8a": {
+      "version-code": 2016204210,
+      "sha512sum": "9e2837253907412adcda4b8ff16423909a8d6db8443411210a08c9b2a381a2f56c35df93d496cd2c3c8c9222cd823c2d7110f0c7f9b3ed19318ec44d582fc971",
+      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.1/EloraFox-162.0.2.1.apk"
+    }
+  }
+}
