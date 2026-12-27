@@ -6,6 +6,11 @@
       "version-code": 2016204354,
       "sha512sum": "2e367515a3d5ec7e4597be6744506745d71ccfb377e92a1226b8348015c9055b2467ef69565ff3c8f912d7dce758783a7a1cb4f1f551d06cde6fbf38feced020",
       "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.2/EloraFox-162.0.2.2.apk"
+    },
+    "armeabi-v7a": {
+      "version-code": 2016204456,
+      "sha512sum": "4c6b21b7c43baa71124d87674bc3e8d9351c21262380be3440e222558a3df014f42ff946d4be32f7981591530e79bc294386d172360085f9d610bd8a44c04278",
+      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.2/EloraFox-162.0.2.2-arm32.apk"
     }
   }
 }
