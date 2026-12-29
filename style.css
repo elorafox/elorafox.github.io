@@ -112,6 +112,9 @@ ol b{display:block;font-size:23px;font-weight:400}
 .dots{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
 .dots button{width:46px;height:46px;border:0;border-radius:50%;background:var(--c);cursor:pointer;transition:box-shadow .2s}
 .dots button[aria-pressed=true]{box-shadow:0 0 0 4px #171230,0 0 0 7px var(--c)}
+.mode{display:inline-flex;margin-top:26px;padding:5px;border-radius:29px;background:#ffffff1a}
+.mode button{min-height:48px;padding:0 28px;border:0;border-radius:24px;background:none;color:inherit;font:inherit;cursor:pointer;transition:background .2s,color .2s}
+.mode button[aria-pressed=true]{background:var(--accent);color:var(--on)}
 .get{padding-top:34vh}
 .stores{list-style:none;margin:0;padding-block:12px}
 .stores li{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0}
@@ -139,6 +142,10 @@ footer p{max-width:none;margin:0}
   .pair{gap:12px}.pair .phone{padding:6px;border-radius:28px}.pair .phone img{border-radius:23px}.low{margin-top:44px}
   .levels{gap:14px}
   .levels.more{gap:10px}.levels.more li{padding:18px 24px 20px;border-radius:26px}.levels.more h3{font-size:22px;margin-bottom:2px}
+  /* The buttons come first, so the phones are still in sight when they change */
+  .try{display:flex;flex-direction:column}
+  .try .dots,.try .mode{order:-1;margin:0 0 20px}
+  .try .mode{align-self:center;margin-bottom:28px}
   .dots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:9px}
   .dots button{width:100%;height:auto;aspect-ratio:1}
   .play+.glass{order:-1}

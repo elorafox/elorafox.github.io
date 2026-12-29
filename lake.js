@@ -1,4 +1,4 @@
-// The lake behind the page, the glass to drag, and the accent colors.
+// The lake behind the page, the glass to drag, and the phones that try on colors.
 {
   const $ = (selector) => document.querySelector(selector);
   const still = matchMedia('(prefers-reduced-motion:reduce)');
@@ -88,21 +88,37 @@
   };
   pane.onpointerup = pane.onpointercancel = () => { hold = null; };
 
-  // The app's accents: name, hue, saturation
-  const accents = [['Purple', 261, 46], ['Blue', 214, 66], ['Green', 135, 24], ['Orange', 24, 78], ['Pink', 342, 66], ['Beige', 18, 28], ['Gray', 255, 8]];
-  const dots = $('.dots');
-  for (const [name, hue, saturation] of accents) {
-    const dot = document.createElement('button');
-    dot.type = 'button';
-    dot.title = name;
-    dot.setAttribute('aria-label', name);
-    dot.setAttribute('aria-pressed', name === 'Purple');
-    dot.style.setProperty('--c', `hsl(${hue} ${saturation}% 58%)`);
-    dot.onclick = () => {
-      document.documentElement.style.setProperty('--hue', hue);
-      document.documentElement.style.setProperty('--sat', saturation + '%');
-      for (const other of dots.children) other.setAttribute('aria-pressed', other === dot);
-    };
-    dots.append(dot);
-  }
+  // The phones try on the app's accents, in light and dark. Every picture is a real one, and loads when it is asked for.
+  const accents = [['Purple', '#6b45b5'], ['Blue', '#5589de'], ['Green', '#5f8b63'], ['Orange', '#fb8037'], ['Pink', '#ec6387'], ['Beige', '#c79a8d'], ['Gray', '#85808f']];
+  const worn = { accent: 'Purple', theme: 'Dark' };
+  const dress = () => {
+    const look = `${worn.accent}-${worn.theme}`.toLowerCase();
+    for (const phone of document.querySelectorAll('[data-screen]')) {
+      const next = new Image();
+      next.src = `img/looks/${phone.dataset.screen}-${look}.webp`;
+      phone.wanted = next;
+      // Shown once it is ready, unless something else was picked by then
+      next.decode().then(() => { if (phone.wanted === next) phone.src = next.src; }, () => {});
+    }
+  };
+  const choices = (group, what, names) => {
+    for (const name of names) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.setAttribute('aria-pressed', name === worn[what]);
+      button.onclick = () => {
+        worn[what] = name;
+        for (const other of group.children) other.setAttribute('aria-pressed', other === button);
+        dress();
+      };
+      group.append(button);
+    }
+    return [...group.children];
+  };
+  choices($('.dots'), 'accent', accents.map(([name]) => name)).forEach((dot, i) => {
+    dot.title = accents[i][0];
+    dot.setAttribute('aria-label', accents[i][0]);
+    dot.style.setProperty('--c', accents[i][1]);
+  });
+  choices($('.mode'), 'theme', ['Light', 'Dark']).forEach((button, i) => { button.textContent = ['Light', 'Dark'][i]; });
 }
