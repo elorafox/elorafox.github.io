@@ -1,16 +1,16 @@
 {
   "app.elorafox.browser": {
-    "version": "162.0.2.2",
-    "release-notes": "https://github.com/elorafox/elorafox/releases/tag/v162.0.2.2",
+    "version": "162.0.2.3",
+    "release-notes": "https://github.com/elorafox/elorafox/releases/tag/v162.0.2.3",
     "arm64-v8a": {
-      "version-code": 2016204354,
-      "sha512sum": "2e367515a3d5ec7e4597be6744506745d71ccfb377e92a1226b8348015c9055b2467ef69565ff3c8f912d7dce758783a7a1cb4f1f551d06cde6fbf38feced020",
-      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.2/EloraFox-162.0.2.2.apk"
+      "version-code": 2016205234,
+      "sha512sum": "e17b7283571e9947969b1f01160ec89ce5f1f20fec77899cc68c01dcf55c2cd05a63359921be746f66f71c646bf64e07e097b29f1d041d3a98e6efd5cac6bd7c",
+      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.3/EloraFox-162.0.2.3.apk"
     },
     "armeabi-v7a": {
-      "version-code": 2016204456,
-      "sha512sum": "4c6b21b7c43baa71124d87674bc3e8d9351c21262380be3440e222558a3df014f42ff946d4be32f7981591530e79bc294386d172360085f9d610bd8a44c04278",
-      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.2/EloraFox-162.0.2.2-arm32.apk"
+      "version-code": 2016205240,
+      "sha512sum": "c227d81989955ad2f125ea241c0f7baffbab73eab4ee8f9edd76c213c34e6298517e236762475220ab642704163459abf984ce0cee968ced144809617b265fd4",
+      "url": "https://github.com/elorafox/elorafox/releases/download/v162.0.2.3/EloraFox-162.0.2.3-arm32.apk"
     }
   }
 }
